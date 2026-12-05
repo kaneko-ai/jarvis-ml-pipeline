@@ -1,0 +1,18 @@
+{
+  "run_id": "47494958568_CDH13",
+  "query": "(CDH13[Title/Abstract] OR T-cadherin[Title/Abstract]) AND free full text[filter]",
+  "status": "success",
+  "started_at": "2026-12-05T07:37:19.834135+00:00",
+  "finished_at": "2026-12-05T07:37:32.944708+00:00",
+  "updated_at": "2026-12-05T07:37:32.945576+00:00",
+  "index_version": "47494958568_CDH13",
+  "pmids": 50,
+  "meta": 50,
+  "pmcids": 42,
+  "pdf_ok": 0,
+  "pdf_fail": 42,
+  "chunks": 0,
+  "index_ok": 1,
+  "failed": false,
+  "error": ""
+}
